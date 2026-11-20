@@ -1,0 +1,37 @@
+/* (Selector universal=)*{
+    color:red;
+
+} */
+
+/* (para etiquetas) p,h1{
+    color: blue;
+} */
+/* 
+#primero{
+    font-weight: bold;
+}
+.mih1{
+    color: greenyellow;
+    /* font-size: 10px; */
+/* }
+Esto quiere decir que coja todos los li dentro del ulul li{
+color: pink;
+}
+ul>li{
+color: purple;
+}/*que se quede con todos los li que son hijos directos de un ul*/
+/* h3+h3{
+    color: brown; */
+/* }los h3 que son hermanos adyacentes
+h3+h3{
+    color: yellow; */
+/* }prevalece siempre la ultima norma que apliques
+span>img{
+    border: 1px red;
+}
+p>img{ */
+    /* border: 1px black;
+}  */
+[alt="primera"]{
+border: 1px solid orange
+}

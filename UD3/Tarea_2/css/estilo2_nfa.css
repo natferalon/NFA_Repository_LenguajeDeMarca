@@ -1,0 +1,30 @@
+table,th,tr,td{
+    border: solid 2px black;
+}
+table{
+    border-collapse: collapse;
+}
+caption{
+    text-align: center;
+}
+img{
+    width: 100px;
+}
+.primeraCelda{
+    background-color: palevioletred;
+    color: aliceblue;
+}
+#Capacidad .GB{
+    font-size: 30px;
+    text-align: center;
+    background-color: gray;
+}
+#lista li{
+color: red;
+}
+#hora{
+background-color: lightgray;
+}
+[colspan="3"],[colspan="2"]{
+    background-color: skyblue;
+}

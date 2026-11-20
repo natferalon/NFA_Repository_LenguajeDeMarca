@@ -1,0 +1,72 @@
+* {
+    /* border: 1px solid blue; */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* p { */
+    /* font-weight: bold; */
+    /* color: red; */
+/* } */
+
+/* #primero {
+    color: green; */
+    /* el id prevalece sobre la etiqueta */
+    /* padding: 20px; */
+    /* el padding es lo que se separa del borde de la etiqueta */
+    /* margin: 30px; */
+    /* el margin es lo que te separas entre etiquetas */
+/* } */
+
+h1{
+    text-align: center; 
+    /* sirve para alinear el texto, en este caso en el centro */
+ }
+
+.verde {
+    /* aplica color a todas las clases con nombre verde */
+    /* background-color: green; */
+    /* width: 50%; ajusta el tamaño*/
+}
+
+div>p {
+    /* solo se van a poner en rojo los hijos directos de un div */
+    /* color: red; */
+}
+
+body>p {
+    /* hijos directos del body */
+    /* font-size: 50px; */
+}
+
+body p {
+    /* afecta a toos los parrafos del body */
+    /* font-size: 50px;     */
+}
+
+p+p {
+    /* hermanos adyascente */
+    /* color: blueviolet; */
+}
+
+/* #primero+p { */
+    /* el parrafo de justo debajo (el [+] mira solo a los hermanos pequeños, es decir, el hermano adyascente pequeño, el siguente de abajo) */
+    /* color: blueviolet;
+}
+#primero~p{ */
+    /* seleciona todo los hermanos pequeños */
+    /* color: orangered;
+} */
+div.div1>h1:hover{
+/* hijo directi de un div */
+/* el hover añade actividad */
+background-color: blue;
+}
+body>p:first-of-type{
+    color: red;
+}
+body>p:last-of-type{
+    color: greenyellow;
+}
+body>p:nth-of-type(2){
+    color: chocolate;
+}
