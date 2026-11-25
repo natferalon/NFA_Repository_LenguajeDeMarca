@@ -1,0 +1,51 @@
+body{
+  background-color: #bacdf1;
+}
+.cambioSeccion{
+  border: 2px dotted darkblue;
+}
+*{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+a:link{
+  color: blueviolet;
+}
+a:visited{
+  color: rgb(131,25,42);
+}
+#titulo{
+  text-align: center;
+  color: brown;
+  font-weight: bold;
+  font-size: 20px;
+}
+#citas p{
+  font-style: italic;
+  font-size: 16px;
+
+}
+#citas h3{
+  font-size: 14px;
+  color: green;
+}
+#citas p::first-letter{
+  color: blue;
+  font-weight: bold;
+  font-size: 200%;
+}
+#citas p::first-line{
+  color: blueviolet;
+}
+#citas p:nth-of-type(1),#citas p:nth-of-type(3){
+  text-decoration: underline red 2px double;
+}
+#pie p:last-of-type:hover{
+ font-size: 200%;
+}
+#pie p:nth-of-type(2):hover{
+  color: red;
+}
+#pie p:nth-of-type(2)::after{
+  content: "- Curso 24/25";
+  color: blue;
+}
