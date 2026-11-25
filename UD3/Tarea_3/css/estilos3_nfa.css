@@ -1,0 +1,30 @@
+.primera>p {
+  /* Descendiente directo */
+  background-color: skyblue;
+}
+
+h2~h2 {
+  /* Hermanos pequeño */
+  color: green;
+}
+
+h2+h2 {
+  /* Hermano pequeño adyascente */
+  border: 2px dotted red;
+}
+
+.segunda p {
+  /* Selector descendiente (parrafos dentro de la clase ) */
+  font-weight: bold;
+}
+
+.segunda,
+.tercera {
+  /* Selector multiple (Cursiva para todos los elementos de la caja 2 y 3) */
+  font-style: italic;
+}
+
+#rosa {
+  /* color rosa al id "rosa" */
+  color: palevioletred;
+}
