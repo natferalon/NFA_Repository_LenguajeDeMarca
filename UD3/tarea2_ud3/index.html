@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlixarFlix</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <header id="inicio">
+    <h1>ALIXARFLIX</h1>
+    <p>Tus películas y series favoritas en un solo lugar</p>
+  </header>
+  <nav>
+    <a class="activo" href="#inicio">Inicio</a>
+    <a href="#peliculas">Películas</a>
+    <a href="#series">Series</a>
+    <a href="#registro">Registro</a>
+  </nav>
+  <main>
+    <section>
+      <h2>Bienvenido a AlixarFlix</h2>
+      <p>Descubre las mejores películas y series del momento.</p>
+    </section>
+    <section id="peliculas" class="catalogo">
+      <h2>Películas</h2>
+      <p>Disfruta de nuestra selección de cine.</p>
+      <article class="pelicula" id="destacada" data-genero="ciencia-ficcion" data-estado="disponible">
+        <img src="img/cartel1.jpg" alt="Cartel de Interstellar">
+        <h3>Interstellar</h3>
+        <p>Ciencia ficción · 2014</p>
+        <p class="valoracion">9,2/10</p>
+        <p>Un viaje por el espacio para encontrar un futuro para la humanidad.</p>
+        <button type="button">Ver película</button>
+      </article>
+      <article class="pelicula estreno" data-genero="ciencia-ficcion" data-estado="disponible">
+        <img src="img/cartel2.jpg" alt="Cartel de Dune: Parte II">
+        <h3>Dune: Parte II</h3>
+        <p>Ciencia ficción · 2024</p>
+        <p class="valoracion">8,8/10</p>
+        <p>Una aventura en un planeta desértico lleno de peligros.</p>
+        <button type="button">Ver película</button>
+      </article>
+      <p class="aviso">También te recomendamos estos títulos:</p>
+      <article class="pelicula premium" data-genero="drama" data-estado="disponible">
+        <img src="img/cartel3.jpg" alt="Cartel de Oppenheimer">
+        <h3>Oppenheimer</h3>
+        <p>Drama · 2023</p>
+        <p class="valoracion">8,5/10</p>
+        <p>La historia de un científico que cambió el mundo.</p>
+        <button type="button">Ver película</button>
+      </article>
+      <article class="pelicula" data-genero="accion" data-estado="disponible">
+        <img src="img/cartel4.jpg" alt="Cartel de Avatar">
+        <h3>Avatar</h3>
+        <p>Acción · 2009</p>
+        <p class="valoracion">8,0/10</p>
+        <p>Una expedición a un mundo extraordinario llamado Pandora.</p>
+        <button type="button">Ver película</button>
+      </article>
+    </section>
+    <section id="series" class="catalogo">
+      <h2>Series</h2>
+      <p>Historias que no podrás dejar de ver.</p>
+      <article class="serie estreno" data-genero="suspense" data-estado="disponible">
+        <img src="img/cartel5.jpg" alt="Cartel de Stranger Things">
+        <h3>Stranger Things</h3>
+        <p>Suspense · 2016</p>
+        <p class="valoracion">8,7/10</p>
+        <p>Un grupo de amigos investiga sucesos misteriosos.</p>
+        <button type="button">Ver serie</button>
+      </article>
+      <article class="serie premium" data-genero="accion" data-estado="disponible">
+        <img src="img/cartel6.jpg" alt="Cartel de The Last of Us">
+        <h3>The Last of Us</h3>
+        <p>Acción · 2023</p>
+        <p class="valoracion">8,8/10</p>
+        <p>Dos supervivientes recorren un mundo transformado.</p>
+        <button type="button">Ver serie</button>
+      </article>
+      <article class="serie" data-genero="suspense" data-estado="no-disponible">
+        <img src="img/cartel7.jpg" alt="Cartel de Breaking Bad">
+        <h3>Breaking Bad</h3>
+        <p>Suspense · 2008</p>
+        <p class="valoracion">9,5/10</p>
+        <p>Un profesor toma una decisión que cambia su vida.</p>
+        <button type="button" disabled>No disponible</button>
+      </article>
+      <article class="serie" data-genero="suspense" data-estado="disponible">
+        <img src="img/cartel8.jpg" alt="Cartel de Dark">
+        <h3>Dark</h3>
+        <p>Suspense · 2017</p>
+        <p class="valoracion">8,7/10</p>
+        <p>Una desaparición revela secretos de varias generaciones.</p>
+        <button type="button">Ver serie</button>
+      </article>
+    </section>
+    <section class="catalogo">
+      <h2>Especial del mes</h2>
+      <article>
+        <h3>Maratón de cine</h3>
+        <p>Una selección especial para el fin de semana.</p>
+      </article>
+    </section>
+    <section id="registro">
+      <h2>Únete a AlixarFlix</h2>
+      <form>
+        <p><label for="nombre">Nombre</label><br><input id="nombre" type="text" placeholder="Introduce tu nombre"></p>
+        <p><label for="correo">Correo electrónico</label><br><input id="correo" type="email"
+            placeholder="Introduce tu correo"></p>
+        <p><label for="clave">Contraseña</label><br><input id="clave" type="password"
+            placeholder="Introduce tu contraseña"></p>
+        <p><input id="condiciones" type="checkbox"><label for="condiciones"> Acepto las condiciones de uso</label></p>
+        <button type="button">Registrarme</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>AlixarFlix · Proyecto de Lenguajes de Marcas</p><a href="#inicio">Volver al inicio</a>
+  </footer>
+</body>
+
+</html>
