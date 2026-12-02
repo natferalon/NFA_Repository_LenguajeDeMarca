@@ -161,3 +161,10 @@ main>section:first-of-type> p::first-letter{
     color: white;
     background-color: #E50914;
 }
+.catalogo article:first-of-type{
+    padding-top: 25px;
+}
+.catalogo article:last-of-type:hover{
+    background-color: #30303e ;
+    
+}
