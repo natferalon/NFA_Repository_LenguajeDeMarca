@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#parrafo1 {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    width: 49%;
+    margin-bottom: 30px;
+    display: inline-block;
+    /* el "inline" a secas pierde la referencia del ancho */
+}
+
+#parrafo2 {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    /* margin-top: 30px; NO PONER EN LOS DOS SITIOS */
+    display: inline-block;
+    width: 49%;
+}
+
+#parrafo3 {
+    background-color: pink;
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+    /* el 0 hace referencia a (arriba y abajo), el segundo valor hace referencia a (izquierda y derecha) */
+}
+
+header {
+
+    width: 50%;
+    /* ahora mi cabezara mide el 50% de la página */
+    border: 2px solid red;
+}
+
+a {
+    display: block;
+}
+
+#alumnas {
+    font-weight: bold;
+    color: red;
+    border: 2px solid yellow;
+    display: inline-block;
+    width: 100px;
+    text-align: center;
+    /* background-color: yellow; */
+}
+
+#imagen1 {
+    /* las imagenes son elementos de linea */
+    /* display: block;
+    margin: 0 auto; */
+    width: 200px;
+}
+
+#imagen2 {
+    /* las etiquedas de linea si responden al ancho */
+    /* display: block;
+    margin: 0 auto; */
+    width: 200px;
+    /*display: none;*//*Desaparece pero el hueco lo ocupan sus hermanos, eso es por qu elo quita del hueco de ejecución*/
+    visibility: hidden;/*Deja de verse pero su hueco no lo ocupa nadie*/
+}
+#imagen3 {
+    /* las etiquedas de linea si responden al ancho */
+    /* display: block;
+    margin: 0 auto; */
+    width: 200px;
+}
+
+article:last-of-type {
+    /*Otra forma de centrar la imagen con su padre*/
+    text-align: center;
+}
+
+/* Los elementos de bloque el centrado depende de el mismo */
+/* Los elementos de lineas son incapaces de centrarse por ellos mismos, 
+necesitan centrarse a traves de su padre, a travez del tex-aling*/
