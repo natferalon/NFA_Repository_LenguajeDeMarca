@@ -125,6 +125,7 @@ button:disabled{
     border-radius: 5px;
     width: 250px;
 }
+/* 29 */
 #registro input[type="text"]:focus, #registro input[type="email"]:focus, #registro input[type="password"]:focus{
    
     border:  #E50914;
@@ -142,6 +143,7 @@ button:disabled{
     content: "★ ";
     color: lightgreen;
 }
+/* 33 */
 .premium h3::after{
  content: " PREMIUM";
  color: gold;
@@ -164,7 +166,35 @@ main>section:first-of-type> p::first-letter{
 .catalogo article:first-of-type{
     padding-top: 25px;
 }
+/* 38 */
 .catalogo article:last-of-type:hover{
     background-color: #30303e ;
     
+}
+/* 39 */
+.catalogo article:nth-of-type(2) h3{
+    color: lightskyblue;
+}
+/* 40 */
+.catalogo article:nth-of-type(even){
+    box-shadow: 0 0 8px #777777;
+}
+/* 41 */
+.catalogo article:nth-last-of-type(2) p{
+    font-style: italic;
+}
+/* 42 */
+.catalogo article:only-of-type{
+    width: 350px;
+    text-align: center;
+}
+/* 43 */
+footer{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+/* 44 */
+footer a{
+    color: #ff7777;
 }
