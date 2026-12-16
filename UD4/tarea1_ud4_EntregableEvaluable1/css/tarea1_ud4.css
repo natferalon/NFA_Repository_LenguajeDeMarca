@@ -1,0 +1,58 @@
+img{
+    width: 100px;
+    border: 1px solid blue ;
+}
+#imagen {
+    text-align: center;
+
+}
+#imagen span{
+    border: 1px solid blue ;
+}
+body>h1{
+    border: 1px solid black;
+    text-align: center;
+}
+#seccion1 h1{
+    border: 1px solid black;
+    text-align: center;
+    
+}
+#seccion1 p{
+    border: 1px solid blue;
+
+
+}
+#seccion1{
+    width: 60%;
+    margin: 0 auto;
+}
+#seccion2 h1{
+    border: 1px solid black;
+    text-align: center;
+    
+}
+#seccion2{
+    background-color: blue;
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 50px;
+}
+#seccion2 div{
+  background-color: greenyellow;
+  width: 150px;
+  height: 75px;
+  display: inline-block;
+    
+    
+}
+
+
+#seccion3 {
+    border: 1px solid blue;
+    text-align: center;
+    
+    padding: 20px;
+    
+}
